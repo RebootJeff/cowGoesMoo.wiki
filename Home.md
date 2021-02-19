@@ -12,7 +12,7 @@ Welcome to the CowGoesMoo wiki!
 
 ## Development Info
 
-- CowGoesMoo has been tested on Windows 10 and MacOS.
+- CowGoesMoo has been tested on Windows 10 and macOS Catalina.
 - The [streetmerchant](https://github.com/jef/streetmerchant) repo is a stellar reference!
 - Certain comments are added to help those who might be learning to code by reading my source code.
 - Key open-source tools used:
