@@ -1,0 +1,11 @@
+## Operating a bot
+
+Due to the repetitive nature of the automated browsing, some websites might identify your instance of CowGoesMoo as a bot. I've run into issues where CowGoesMoo operates just fine on the CVS website, but then when I manually (ironic) browse the CVS vaccine site, it gives me error messages that suggest I'm a bot. This implies that it's marked my IP address for bot-like behavior.
+
+One possible solution for this, is to use a VPN to change your IP address.
+
+## Walgreens
+
+Walgreens has a tendency to give **_false positives_**.
+
+Their website will say "Appointments available", but what they really mean is "Appointments for a 1st dose are available, but there are no appointments for a 2nd dose, and you have to schedule both doses, so you can't actually get an appointment for a 1st dose. Oopsies! I guess we kinda suck?"
