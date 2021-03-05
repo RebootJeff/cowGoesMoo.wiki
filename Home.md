@@ -5,7 +5,7 @@ Welcome to the CowGoesMoo wiki!
 - Pharmacies like CVS and Walgreens don't have a wait list or queue system for the COVID vaccine. I don't want my mom to have to deal with constantly refreshing the pharmacy websites to check for open appointments.
 - As you can imagine, the pharmacies don't provide open APIs to query for appointment availability status. So this app relies on web crawling rather than direct API calls.
 
-## The Name
+## What's with the name?
 
 "Cow" ➡ [vaccine](https://www.google.com/search?q=origin+of+the+word+vaccine). "Goes Moo" ➡ notifications.
 
