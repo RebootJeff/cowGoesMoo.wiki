@@ -1,0 +1,1 @@
+![crappy logo for CowGoesMoo](https://user-images.githubusercontent.com/4919808/112778349-32646100-8ff9-11eb-83d7-6ac5adb5153e.png)
