@@ -4,6 +4,10 @@ Due to the repetitive nature of the automated browsing, some websites might iden
 
 One possible solution for this, is to use a VPN to change your IP address.
 
+## CVS
+
+To configure cities you want to check for CVS appointments, I suggest visiting [the CVS COVID vaccine webpage](https://www.cvs.com/immunizations/covid-19-vaccine) and looking at the list of cities for whichever states you're interested in. Then copy and paste the cities you care about into the `privateConfig.js` file.
+
 ## Walgreens
 
 Walgreens has a tendency to give **_false positives_**.
