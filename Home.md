@@ -1,5 +1,7 @@
 Welcome to the CowGoesMoo wiki!
 
+![CowGoesMoo logo](https://user-images.githubusercontent.com/4919808/112778349-32646100-8ff9-11eb-83d7-6ac5adb5153e.png)
+
 ## Background
 
 - Pharmacies like CVS and Walgreens don't have a wait list or queue system for the COVID vaccine. I don't want my mom to have to deal with constantly refreshing the pharmacy websites to check for open appointments.
