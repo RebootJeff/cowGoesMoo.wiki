@@ -10,6 +10,5 @@ To configure cities you want to check for CVS appointments, I suggest visiting [
 
 ## Walgreens
 
-Walgreens has a tendency to give **_false positives_**.
-
-Their website will say "Appointments available", but what they really mean is "Appointments for a 1st dose are available, but there are no appointments for a 2nd dose, and you have to schedule both doses, so you can't actually get an appointment for a 1st dose. Oopsies! I guess we kinda suck?"
+* Walgreens has a tendency to give **_false positives_**. Their website will say "Appointments available", but what they really mean is "Appointments for a 1st dose are available, but there are no appointments for a 2nd dose, and you have to schedule both doses, so you can't actually get an appointment for a 1st dose. Oopsies! I guess we kinda suck?"
+* Their site also has some cookie restriction. I haven't completely figured it out, but for now, the work-around is to run CowGoesMoo with `HIDE_BROWSER = false` (rather than the default of `true`) in your [config](https://github.com/RebootJeff/cowGoesMoo/blob/main/privateConfig-example.js#L42).
